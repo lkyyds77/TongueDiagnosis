@@ -1,0 +1,110 @@
+[0;32mI (114) esp_image: segment 1: paddr=00024420 vaddr=3fc963ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x2a (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4200a403
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce3818,len:0x1750
+load:0x403c9700,len:0x4
+load:0x403c9704,len:0xc00
+load:0x403cc700,len:0x2e0c
+entry 0x403c9908
+[0;32mI (26) boot: ESP-IDF v5.1.4 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time May  8 2026 23:42:10[0m
+[0;32mI (27) boot: Multicore bootloader[0m
+[0;32mI (30) boot: chip revision: v0.2[0m
+[0;32mI (34) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (38) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (43) boot.esp32s3: SPI Flash Size : 2MB[0m
+[0;32mI (48) boot: Enabling RNG early entropy source...[0m
+[0;32mI (53) boot: Partition Table:[0m
+[0;32mI (57) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (64) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (72) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (79) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (87) boot: End of partition table[0m
+[0;32mI (91) esp_image: segment 0: paddr=00010020 vaddr=3c040020 size=143f8h ( 82936) map[0m
+[0;32mI (114) esp_image: segment 1: paddr=00024420 vaddr=3fc96300 size=053d0h ( 21456) load[0m
+[0;32mI (119) esp_image: segment 2: paddr=000297f8 vaddr=40374000 size=06820h ( 26656) load[0m
+[0;32mI (126) esp_image: segment 3: paddr=00030020 vaddr=42000020 size=3c29ch (246428) map[0m
+[0;32mI (173) esp_image: segment 4: paddr=0006c2c4 vaddr=4037a820 size=0bac8h ( 47816) load[0m
+[0;32mI (191) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (192) boot: Disabling RNG early entropy source...[0m
+[0;32mI (203) cpu_start: Multicore app[0m
+[0;32mI (203) octal_psram: vendor id    : 0x0d (AP)[0m
+[0;32mI (204) octal_psram: dev id       : 0x02 (generation 3)[0m
+[0;32mI (207) octal_psram: density      : 0x03 (64 Mbit)[0m
+[0;32mI (212) octal_psram: good-die     : 0x01 (Pass)[0m
+[0;32mI (217) octal_psram: Latency      : 0x01 (Fixed)[0m
+[0;32mI (223) octal_psram: VCC          : 0x01 (3V)[0m
+[0;32mI (228) octal_psram: SRF          : 0x01 (Fast Refresh)[0m
+[0;32mI (233) octal_psram: BurstType    : 0x01 (Hybrid Wrap)[0m
+[0;32mI (239) octal_psram: BurstLen     : 0x01 (32 Byte)[0m
+[0;32mI (245) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)[0m
+[0;32mI (251) octal_psram: DriveStrength: 0x00 (1/1)[0m
+[0;32mI (257) MSPI Timing: PSRAM timing tuning index: 5[0m
+[0;32mI (261) esp_psram: Found 8MB PSRAM device[0m
+[0;32mI (266) esp_psram: Speed: 80MHz[0m
+[0;32mI (270) cpu_start: Pro cpu up.[0m
+[0;32mI (274) cpu_start: Starting app cpu, entry point is 0x4037569c[0m
+[0;32mI (0) cpu_start: App cpu up.[0m
+[0;32mI (732) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (742) cpu_start: Pro cpu start user code[0m
+[0;32mI (742) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (742) cpu_start: Application information:[0m
+[0;32mI (745) cpu_start: Project name:     TongueDiagnosis[0m
+[0;32mI (750) cpu_start: App version:      1[0m
+[0;32mI (755) cpu_start: Compile time:     May  9 2026 22:47:50[0m
+[0;32mI (761) cpu_start: ELF file SHA256:  204360c1e6d5ecde...[0m
+[0;32mI (767) cpu_start: ESP-IDF:          v5.1.4[0m
+[0;32mI (772) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (776) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (781) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (786) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (793) heap_init: At 3FC9C130 len 0004D5E0 (309 KiB): DRAM[0m
+[0;32mI (799) heap_init: At 3FCE9710 len 00005724 (21 KiB): STACK/DRAM[0m
+[0;32mI (806) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (812) heap_init: At 600FE010 len 00001FD8 (7 KiB): RTCRAM[0m
+[0;32mI (819) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator[0m
+[0;32mI (827) spi_flash: detected chip: gd[0m
+[0;32mI (830) spi_flash: flash io: dio[0m
+[0;33mW (834) spi_flash: Detected size(8192k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (847) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (854) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (861) app_start: Starting scheduler on CPU0[0m
+[0;32mI (866) app_start: Starting scheduler on CPU1[0m
+[0;32mI (866) main_task: Started on CPU0[0m
+[0;32mI (876) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (886) main_task: Calling app_main()[0m
+[0;32mI (886) cam_lcd: Starting camera -> LCD preview[0m
+[0;32mI (896) gpio: GPIO[48]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (906) gpio: GPIO[43]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (1036) cam_lcd: LCD ready (240x240)[0m
+[0;32mI (1036) s3 ll_cam: DMA Channel=1[0m
+[0;32mI (1036) cam_hal: cam init ok[0m
+[0;32mI (1036) sccb: pin_sda 4 pin_scl 5[0m
+[0;32mI (1036) sccb: sccb_i2c_port=1[0m
+[0;32mI (1046) camera: Camera PID=0x26 VER=0x42 MIDL=0x7f MIDH=0xa2[0m
+[0;32mI (1046) camera: Detected OV2640 camera[0m
+[0;32mI (1056) camera: Detected camera at address=0x30[0m
+[0;32mI (1136) cam_hal: PSRAM DMA mode disabled[0m
+[0;32mI (1136) s3 ll_cam: node_size: 3840, nodes_per_line: 1, lines_per_node: 8[0m
+[0;32mI (1136) s3 ll_cam: dma_half_buffer_min:  3840, dma_half_buffer: 11520, lines_per_half_buffer: 24, dma_buffer_size: 23040[0m
+[0;32mI (1146) cam_hal: buffer_size: 23040, half_buffer_size: 11520, node_buffer_size: 3840, node_cnt: 6, total_cnt: 10[0m
+[0;32mI (1156) cam_hal: Allocating 115200 Byte frame buffer in PSRAM[0m
+[0;32mI (1166) cam_hal: Allocating 115200 Byte frame buffer in PSRAM[0m
+[0;32mI (1176) cam_hal: cam config ok[0m
+[0;32mI (1176) ov2640: Set PLL: clk_2x: 1, clk_div: 3, pclk_auto: 1, pclk_div: 8[0m
+[0;32mI (1256) cam_lcd: Camera ready (RGB565 240x240)[0m
+[0;32mI (1256) sdcard_storage: Mounting SD card at /sdcard (SDMMC 1-bit)[0m
+[0;32mI (1256) gpio: GPIO[39]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1266) gpio: GPIO[38]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1276) gpio: GPIO[40]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+cam_hal: EV-VSYNC-OVF
+Name: SS04G
+Type: SDSC
+Speed: 20.00 MHz (limit: 20.00 MHz)
+Size: 481MB
+CSD: ver=1, sector_size=512, capacity=985088 read_bl_len=10
+SSR: bus_width=1
+[0;32mI (1646) main_task: Returned from app_main()[0m
